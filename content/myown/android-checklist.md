@@ -5,7 +5,6 @@ summary:
   Snadno použitelná aplikace, která usnadňuje organizaci opakujících se činností nebo procesů.
   Aplikace umožňuje vytvářet také jednorázové seznamy, jako např. nákupní seznamy a todo listy.
 tags: ["Android", "Kotlin", "MVVM", "Live Data"]
-ShowBreadCrumbs: true
 cover:
   image: /myown/images/android_reusable1.webp
 ---

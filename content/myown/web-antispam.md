@@ -3,7 +3,6 @@ date: "2021-07-02"
 title: WordPress plugin Anti-spam Reloaded
 summary: Pro filtrování spamu v komentářích webů WordPress spravuji od roku 2020 plugin Anti-spam Reloaded.
 tags: ["webové technologie", "WordPress", "PHP"]
-ShowBreadCrumbs: true
 cover:
   image: https://github.com/kudlav/anti-spam/raw/master/assets/banner-772x250.png
 ---

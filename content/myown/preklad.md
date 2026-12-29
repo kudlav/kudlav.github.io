@@ -5,7 +5,6 @@ summary:
   Již od základky dobrovolně překládám aplikace, které používám. Tímto způsobem se je snažím
   podporovat.
 tags: ["Gettext", "Transifex", "Weblate", "OpenStreetMap"]
-ShowBreadCrumbs: true
 cover:
   image: /myown/images/preklady_tribalwarsmap.webp
 ---

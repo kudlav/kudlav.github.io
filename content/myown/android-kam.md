@@ -5,7 +5,6 @@ summary:
   S tvorbou mobilních aplikací jsem začal v roce 2019. Aplikace KaM VUT poskytuje nejdůležitější
   informace z oficiálních stránek Kolejí a Menz.
 tags: ["Android", "Kotlin"]
-ShowBreadCrumbs: true
 cover:
   image: /myown/images/android_kam1.webp
 ---

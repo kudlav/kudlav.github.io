@@ -5,7 +5,6 @@ summary:
   Jednoduchá aplikace pro studenty VUT. V rámci mých úprav jsem do aplikace přidal prohlášení
   o bezpříznakovosti, opravil index pro studenty FIT a dále ji udržoval.
 tags: ["Android", "Kotlin", "fork"]
-ShowBreadCrumbs: true
 cover:
   image: /myown/images/android_index1.webp
 ---

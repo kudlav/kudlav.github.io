@@ -3,7 +3,6 @@ date: "2017-01-01"
 title: Stránky KMŽ Brno I
 summary: V roce 2016/2017 jsem realizoval přechod webu ze stařičkého phpRS na redakční systém WordPress.
 tags: ["webové technologie", "WordPress", "PHP"]
-ShowBreadCrumbs: true
 cover:
   image: /myown/images/web_kmznew.webp
 ---

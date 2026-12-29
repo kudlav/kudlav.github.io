@@ -5,7 +5,6 @@ summary:
   Má nejhezčí aplikace vytvořená v Pythonu, zároveň je to také jediná aplikace s UI vytvořená
   na střední škole s praktickým využitím.
 tags: ["Python3", "tkinter"]
-ShowBreadCrumbs: true
 cover:
   image: /myown/images/game.webp
 ---

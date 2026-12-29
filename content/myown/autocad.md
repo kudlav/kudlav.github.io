@@ -5,7 +5,6 @@ summary:
   3D rozebíratelný model vytvořený v programu AutoCAD 2013, jako ročníková práce předmětu Grafika
   a webdesign 2. ročníku střední školy.
 tags: ["3D grafika", "AutoCAD"]
-ShowBreadCrumbs: true
 cover:
   image: /myown/images/lego1.webp
 ---

@@ -3,21 +3,13 @@ locale: "cs-CZ"
 title: "Kudlac's"
 description: "Kudlac's - osobní stránky"
 theme: "PaperMod"
-defaultTheme: "auto"
-disableSpecial1stPost: "true"
 defaultContentLanguage: cs
-
-pagination:
-  pagerSize: 20
 
 params:
   DateFormat: "2006"
   ShowPostNavLinks: true
   cover:
     hiddenInSingle: true
-    responsiveImages: true
-  assets:
-    favicon: "favicon.ico"
   footer:
     hideCopyright: true
 

@@ -4,7 +4,6 @@ summary:
   Progresivní webová aplikace, která představuje výukový portál GoLearn Studenti jsou vyučováni
   průběžnými úkoly a učitelé vidí postup svých žáků a tříd.
 tags: ["PWA", "NLP", "PHP", "Nette", "JavaScript", "Python", "Pandas"]
-ShowBreadCrumbs: true
 cover:
   image: /myown/images/golearn1.webp
 title: Progresivní webová aplikace GoLearn

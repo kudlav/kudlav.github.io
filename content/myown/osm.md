@@ -5,7 +5,6 @@ summary:
   Od roku 2015 mapuji místa která nejsou v mapách, mažu, doplňuji, zlepšuji. Jsem členem
   OSM Česká republika a podílím se na překladu a vývoji několika aplikací postavených nad OSM.
 tags: ["iD", "JOSM", "Vespucci", "OsmAPP", "Unroll"]
-ShowBreadCrumbs: true
 cover:
   image: /myown/images/osmapp.webp
 ---

@@ -5,7 +5,6 @@ summary:
   Osvětlení urbanistického modelu pomocí WiFi kontroléru ESP32 a programovatelného RGB LED pásku
   WS2812.
 tags: ["ESP32", "WS2812", "PlatformIO", "C++", "JavaScript", "webové technologie"]
-ShowBreadCrumbs: true
 cover:
   image: /myown/images/smichov-etapa_IV.webp
 ---

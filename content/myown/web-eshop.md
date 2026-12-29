@@ -5,7 +5,6 @@ summary:
   Základní systém pro e-shopy. Obsahuje objednávkový proces, seznam produktů a statické stránky.
   E-shop lze používat i v režimu bazar.
 tags: ["webové technologie", "Nette", "PHP"]
-ShowBreadCrumbs: true
 cover:
   image: /myown/images/web_matura2mac.webp
 ---

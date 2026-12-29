@@ -5,7 +5,6 @@ summary:
   hJOP Driver je jednoduchá aplikace, která umožňuje řízení jízdy vlaků na modelovém kolejišti.
   Od roku 2020 aplikaci spravuji a doplňuji o další funkce.
 tags: ["Android", "Java", "Kotlin", "realtime"]
-ShowBreadCrumbs: true
 cover:
   image: /myown/images/android_hjop.webp
 ---

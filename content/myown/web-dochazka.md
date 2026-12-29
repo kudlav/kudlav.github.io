@@ -5,7 +5,6 @@ summary:
   Jednoduchá stránka napsaná v jazyce PHP zobrazující přítomnost studentů a učitelů školy
   SPŠEIT Purkyňova.
 tags: ["webové technologie", "PHP", "cron"]
-ShowBreadCrumbs: true
 cover:
   image: /myown/images/web_zdeandroid.webp
 ---

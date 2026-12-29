@@ -6,7 +6,6 @@ summary:
   Knihovna byla implementovaná v React Native. Za pomocí TensorFlow Lite a dalších metod došlo
   k výraznému zrychlení.
 tags: ["Android", "TensorFlow", "React Native", "speech processing"]
-ShowBreadCrumbs: true
 cover:
   image: /myown/images/android_sewrapper2.webp
 ---

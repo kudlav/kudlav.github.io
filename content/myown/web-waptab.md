@@ -5,7 +5,6 @@ summary:
   rozšiřitelnost a modularitu. Uživatelům nabízí domovskou stránku, kterou si mohou pomocí widgetů
   a nastavení upravit podle svého.
 tags: ["webové technologie", "React"]
-ShowBreadCrumbs: true
 cover:
   image: /myown/images/web_waptab.webp
 title: Osobní domovská stránka
