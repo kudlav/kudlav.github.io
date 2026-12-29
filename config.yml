@@ -1,5 +1,5 @@
 baseURL: "https://kudlav.github.io/"
-languageCode: "cs-CZ"
+locale: "cs-CZ"
 title: "Kudlac's"
 description: "Kudlac's - osobní stránky"
 theme: "PaperMod"
@@ -18,6 +18,8 @@ params:
     responsiveImages: true
   assets:
     favicon: "favicon.ico"
+  footer:
+    hideCopyright: true
 
 markup:
   goldmark:

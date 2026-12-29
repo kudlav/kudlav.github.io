@@ -1,0 +1,17 @@
+{{- /* Standalone page without the site header: no "main" block, so baseof.html is not used */ -}}
+<!DOCTYPE html>
+<html lang="{{ site.Language }}" dir="{{ .Language.Direction | default "auto" }}" data-theme="{{ site.Params.defaultTheme | default "auto" }}">
+
+<head>
+    {{- partial "head.html" . }}
+</head>
+
+<body id="top">
+    <main class="main">
+        <div class="post-content md-content">
+            {{ .Content }}
+        </div>
+    </main>
+</body>
+
+</html>

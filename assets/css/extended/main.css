@@ -21,6 +21,7 @@ img {
 }
 
 .entry-cover img {
+  align-self: center;
   max-height: 16rem;
   width: auto;
 }
@@ -61,11 +62,15 @@ img {
   transition: border .3s ease, color .3s ease;
 }
 
+.post-content a:not(.anchor) {
+  text-decoration: none;
+}
+
 .post-content a:hover {
   border-color: currentColor;
 }
 
-.nav a,
+.header-nav a,
 #theme-toggle,
 .social-icons a,
 .breadcrumbs a,
@@ -73,7 +78,7 @@ img {
   transition: color .3s ease, color .3s ease;
 }
 
-.nav a:hover,
+.header-nav a:hover,
 #theme-toggle:hover,
 .social-icons a:hover,
 .breadcrumbs a:hover {

@@ -4,13 +4,13 @@ Powered by [Hugo](https://gohugo.io/) - static site generator. Theme by [PaperMo
 
 ## Installation
 
-<https://gohugo.io/installation/>
+Install Hugo
 
-### Ubuntu
+<https://gohugo.io/installation/linux/#repository-packages>
+
+Fetch Hugo theme
 
 ```sh
-wget https://github.com/gohugoio/hugo/releases/download/v0.142.0/hugo_0.142.0_linux-amd64.deb
-sudo dpkg -i hugo_0.142.0_linux-amd64.deb
 git submodule update --init --recursive
 ```
 
