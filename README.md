@@ -14,7 +14,7 @@ Fetch Hugo theme
 git submodule update --init --recursive
 ```
 
-## Develompent
+## Development
 
 ```sh
 hugo server -D
