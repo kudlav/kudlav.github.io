@@ -4,7 +4,7 @@ title: Mokry nosek
 summary:
   E-ink displej, který na jednom místě ukazuje počasí, meníčka, odjezdy MHD, sdílená kola, události i aktuální teplotu
   s vlhkostí.
-tags: ["ESP32", "e-ink", "PlatformIO", "C++", "TypeScript", "Node.js", "Vue"]
+tags: ["ESP32", "PlatformIO", "C++", "TypeScript", "Node.js", "GTFS"]
 cover:
   image: /myown/images/mokrynosek1.avif
 ---

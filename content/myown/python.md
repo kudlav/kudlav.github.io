@@ -4,7 +4,7 @@ title: Hra 2048
 summary:
   Má nejhezčí aplikace vytvořená v Pythonu, zároveň je to také jediná aplikace s UI vytvořená
   na střední škole s praktickým využitím.
-tags: ["Python3", "tkinter"]
+tags: ["Python", "tkinter"]
 cover:
   image: /myown/images/game.webp
 ---
