@@ -109,6 +109,17 @@ img {
   margin-bottom: .6em;
 }
 
+/* Make the whole project card clickable */
+.post-entry.project a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.post-entry.project:hover a {
+  border-color: currentColor;
+}
+
 .post-entry.sports {
    background: #03a9f415;
 }
