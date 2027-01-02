@@ -10,6 +10,7 @@ cover:
 ---
 
 Domácí informační displej s e-ink panelem. Na jednom místě ukazuje předpověď počasí, přes den odjezdy MHD a sdílená kola, přes poledne meníčka nejbližších restaurací a v noci úspornou variantu s kalendářem a připomínkami.
+Namísto 3D tisku je displej umístěn do dřevěného rámečku IKEA [RÖDALM](https://www.ikea.com/cz/cs/p/roedalm-ram-cerna-10548867/).
 
 ![Kočka prohlížející si displej s odjezdy MHD](/myown/images/mokrynosek2.avif)
 ![Displej s předpovědí počasí, kalendářem a připomínkou](/myown/images/mokrynosek1.avif)

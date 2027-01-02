@@ -4,7 +4,7 @@ layout: plain
 url: /vut-index
 ---
 
-# ![App Icon](/policy/icon-index.webp) VUT Index
+# ![App Icon](/policy/images/icon-index.webp) VUT Index
 <a href="#en">EN</a>
 
 ## Zásady ochrany osobních údajů 🔒

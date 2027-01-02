@@ -26,3 +26,6 @@ menu:
     - name: Tvorba
       url: /myown/
       weight: 2
+
+taxonomies:
+  tag: tags

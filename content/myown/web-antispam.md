@@ -10,7 +10,7 @@ cover:
 ![Header banner](https://github.com/kudlav/anti-spam/raw/master/assets/banner-772x250.png)
 
 Od roku 2020 spravuji plugin [Anti-spam Reloaded](https://wordpress.org/plugins/anti-spam-reloaded/) pro redakční systém [WordPress](https://wordpress.org/).
-Plugin je v současné době aktivně používán na více než 2 000 webech.
+Plugin je v současné době aktivně používán na více než 1 000 webech.
 Plugin je vývojem pokračováním pluginu [Anti-spam](https://wordpress.org/plugins/anti-spam/), který byl vytvořen v roce 2008, avšak byl odkoupen, přejmenován na Titan Anti-spam & Security a stal se z něj zcela jiný plugin.
 
 Plugin úspěšně blokuje 100 % komentářů, které tvoří spam-boti v komentářových sekcích WP.

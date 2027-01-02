@@ -4,7 +4,7 @@ layout: plain
 url: /reusable-checklist
 ---
 
-# ![App Icon](/policy/icon-reusable.webp) Reusable Checklist
+# ![App Icon](/policy/images/icon-reusable.webp) Reusable Checklist
 
 ## Zásady ochrany osobních údajů 🔒
 

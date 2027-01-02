@@ -16,4 +16,4 @@ Uživatelům nabízí domovskou stránku, kterou si mohou pomocí widgetů a nas
 ![Personal homepage screenshot](/myown/images/web_waptab.webp)
 
 - [kudlac.tode.cz/waptab](https://kudlac.tode.cz/waptab)
-- [Github](https://github.com/kudlav/waptab/)
+- [GitHub](https://github.com/kudlav/waptab/)

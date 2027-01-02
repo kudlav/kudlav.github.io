@@ -19,4 +19,4 @@ Stránka je responzivní a také ji lze v mobilním telefonu připnout stejně j
 ![Eshop administration - customers](/myown/images/web_matura3mac.webp)
 
 - [kudlac.tode.cz/iishop](https://kudlac.tode.cz/iishop)
-- [Github](https://github.com/kudlav/MaturitaShop/)
+- [GitHub](https://github.com/kudlav/MaturitaShop/)
